@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Biography",
+  "description": "A beautifully crafted personal biography website with an interactive timeline, portfolio highlights, and an integrated real-time editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
